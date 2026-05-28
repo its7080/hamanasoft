@@ -1,3 +1,0 @@
-<?php
-// Fast2SMS API Key
-define("SMS_API_KEY", "PASTE_YOUR_FAST2SMS_API_KEY");
